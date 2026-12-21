@@ -18,17 +18,17 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     hero_status: 'Abierta a oportunidades',
     hero_cert: 'Recibida de Analista en Sistemas Informáticos',
     hero_role: 'AI Model Training: Data Quality &amp; Validation',
-    hero_sub: 'Analista en Sistemas Informáticos en el último año de Ingeniería en Sistemas, ya trabajando en la industria de la IA, liderando la calidad de datos para el entrenamiento de modelos de IA en ITpipes. Bilingüe español–inglés (C2).',
+    hero_sub: 'Analista en Sistemas Informáticos y estudiante del último año de Ingeniería en Sistemas Informáticos, ya trabajando en IA: lidero la calidad de datos para el entrenamiento de modelos en ITpipes. Bilingüe español–inglés (C2).',
     hero_cta1: 'Contactame →',
     hero_cta2: 'Ver mi experiencia',
     photo_label: 'Valentina Morana, hacé clic para una sorpresa',
     now_building: 'Construyendo ahora · en vivo desde GitHub',
     now_commit_fallback: 'El último commit se actualiza acá automáticamente',
     now_learning: 'Aprendiendo ahora',
-    now_learning_title: 'Ingeniería en Sistemas',
-    now_learning_detail: 'UAI · último año',
+    now_learning_title: 'Agentes de IA',
+    now_learning_detail: 'Agents Course de Hugging Face',
     about_title: 'Ingeniera en proceso. <span class="accent">Analista en acción.</span>',
-    about_text: 'Conecto los pipelines de datos con las operaciones del negocio y explico ideas complejas con claridad, en español y en inglés.',
+    about_text: 'Hago que los modelos de IA aprendan de los datos correctos: defino criterios de calidad, detecto errores antes del entrenamiento y construyo las herramientas que automatizan esos controles.',
     work_title: 'Dónde trabajé',
     d_itp: 'Sep 2025 – Actualidad',
     d_itp_r1: 'Abr 2026 – Actualidad',
@@ -49,38 +49,41 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     job3_title: 'Analista de Seguros Médicos',
     job3_desc: 'Investigué y validé información de pacientes para casos de seguros médicos de EE.UU., completé datos faltantes y mantuve los registros precisos para la toma de decisiones.',
     projects_title: 'Lo que construí',
+    p1_role: 'Mi rol: Proyecto individual. Diseñé y desarrollé todo el sistema: arquitectura, seguridad, procesos de negocio, instalador y documentación.',
+    p2_role: 'Mi rol: Proyecto individual. Armé el hardware, el firmware de Arduino y la app para Android.',
+    p3_role: 'Mi rol: Project manager de un equipo de 6; coordiné el trabajo de punta a punta, de la ingesta a los dashboards finales.',
     p1_desc: 'Sistema de escritorio para una empresa de alquiler de ropa por suscripción, del alta del cliente al despacho y la devolución.',
     p1_b1: 'Arquitectura en capas con 6 patrones de diseño',
     p1_b2: 'Datos encriptados, login seguro y bitácora de auditoría',
     p1_b3: 'Instalador de un clic que configura la base de datos',
-    view_github: 'Ver en GitHub ↗',
     p2_title: 'Show de luces interactivo: IoT con sensor de sonido',
     p2_desc: 'Iluminación inteligente que reacciona al sonido en tiempo real, con una app para Android.',
     p3_title: 'Data Lake: estadísticas criminales en Argentina',
-    p3_desc: 'Estadísticas criminales públicas estructuradas, modeladas y analizadas.',
+    p3_desc: 'Proyecto en equipo sobre las estadísticas criminales públicas de Argentina (SNIC, 2000–2024): ingesta con Apache NiFi, limpieza con Python y pandas, un modelo en estrella y dashboards en Tableau por año, tipo de delito, provincia y género de las víctimas.',
     more_github: '…y muchos más en GitHub',
     skills_label: 'Habilidades y certificaciones',
     toolkit_title: 'Mis herramientas',
-    sk_languages: 'Lenguajes',
-    sk_frameworks: 'Frameworks y librerías',
+    sk_ai: 'IA y automatización',
+    sk_n8n: 'n8n (agentes de IA)',
     sk_data: 'Datos y BI',
-    sk_automation: 'Automatización',
+    sk_software: 'Ingeniería de software',
     sk_tools: 'Herramientas',
     certs_title: 'Siempre aprendiendo',
     cert_cyber: 'Ciberseguridad, Hacking Ético y Riesgo Digital',
+    cert_award: 'Premio a las Buenas Prácticas (UAI) por un proyecto de Inferencia Estadística, presentado en el podcast académico de la universidad.',
     cert_google: 'Análisis de Datos · Foundations of Project Management',
     contact_title: '¡Trabajemos juntos!',
-    contact_sub: 'Abierta a oportunidades full-time y freelance.'
+    contact_sub: 'Abierta a oportunidades remotas, full-time y freelance.'
   };
 
   var ui = {
     en: {
       theme_to_dark: 'Switch to dark mode', theme_to_light: 'Switch to light mode',
-      updated: 'updated', locale: 'en'
+      last_commit: 'Last commit', locale: 'en'
     },
     es: {
       theme_to_dark: 'Cambiar a modo oscuro', theme_to_light: 'Cambiar a modo claro',
-      updated: 'actualizado', locale: 'es'
+      last_commit: 'Último commit', locale: 'es'
     }
   };
 
@@ -184,8 +187,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     if (repo) repo.textContent = nowData.repo;
     if (commit) {
       commit.removeAttribute('data-i18n');
-      commit.textContent = nowData.message || ui[currentLang].updated;
-      commit.title = nowData.message || '';
+      commit.textContent = ui[currentLang].last_commit;
     }
     var ago = document.getElementById('now-ago');
     if (ago) ago.textContent = timeAgo(nowData.date);

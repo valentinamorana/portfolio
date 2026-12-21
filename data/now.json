@@ -1,12 +1,12 @@
 {
   "learning": {
     "en": {
-      "title": "Systems Engineering",
-      "sub": "UAI · final year"
+      "title": "AI Agents",
+      "sub": "Hugging Face Agents Course"
     },
     "es": {
-      "title": "Ingeniería en Sistemas",
-      "sub": "UAI · último año"
+      "title": "Agentes de IA",
+      "sub": "Agents Course de Hugging Face"
     }
   }
 }

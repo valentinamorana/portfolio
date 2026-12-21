@@ -366,6 +366,7 @@ a.now-item:hover .now-arrow { color: var(--accent); transform: translate(2px, -2
 
 .bn-grid { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .bn-s2 { grid-column: span 2; }
+.projects-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 .project { border-radius: 28px; padding: 24px; display: flex; flex-direction: column; gap: 8px; transition: transform 0.25s ease; }
 .project:hover { transform: translateY(-4px); }
@@ -387,8 +388,17 @@ a.now-item:hover .now-arrow { color: var(--accent); transform: translate(2px, -2
 .project-points { list-style: none; margin-top: 4px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: var(--feat-text); }
 .project-points li { display: flex; gap: 10px; }
 .project-points li > span:first-child { color: var(--feat-label); }
+.project-lilac .project-points { color: var(--lilac-card-text); }
+.project-lilac .project-points li > span:first-child { color: var(--lilac-ink); }
+.project-role { font-size: 14px; font-weight: 600; }
+.project-featured .project-role { color: var(--feat-label); }
+.project-lilac .project-role { color: var(--lilac-ink); }
+.project-pink .project-role { color: var(--pink-ink); }
 .project-foot { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
 .project-featured .chips span { background: var(--feat-chip); }
+.btn-card { align-self: flex-start; margin-top: 4px; padding: 0 16px; }
+.projects-grid .project-featured { padding: 24px 24px clamp(24px, 3vw, 36px); gap: 8px; }
+.projects-grid .project-featured .project-desc { font-size: 15px; }
 
 .project-lilac { background: var(--lilac); }
 .project-lilac .project-tag { color: var(--lilac-ink); }
@@ -557,6 +567,7 @@ a.now-item:hover .now-arrow { color: var(--accent); transform: translate(2px, -2
 
 @media (max-width: 1000px) {
   .bn-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .projects-grid > .project:first-child { grid-column: span 2; }
 }
 
 @media (max-width: 760px) {
@@ -571,7 +582,7 @@ a.now-item:hover .now-arrow { color: var(--accent); transform: translate(2px, -2
 
 @media (max-width: 640px) {
   .bn-grid { grid-template-columns: minmax(0, 1fr); }
-  .bn-s2 { grid-column: auto; }
+  .bn-s2, .projects-grid > .project:first-child { grid-column: auto; }
   .now-item { padding: 18px 20px; }
   .promoted { margin-left: -48px; }
   .cert-list li { flex-wrap: wrap; gap: 4px 16px; }
