@@ -67,7 +67,6 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     sk_automation: 'Automatización',
     sk_tools: 'Herramientas',
     certs_title: 'Siempre aprendiendo',
-    cert_new: 'Nuevo',
     cert_cyber: 'Ciberseguridad, Hacking Ético y Riesgo Digital',
     cert_google: 'Análisis de Datos · Foundations of Project Management',
     contact_title: '¡Trabajemos juntos!',
