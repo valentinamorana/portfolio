@@ -16,7 +16,7 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     lang_label: 'Idioma',
     cv_btn: 'Descargar CV',
     hero_status: 'Abierta a oportunidades',
-    hero_cert: 'Título intermedio: Analista en Sistemas Informáticos',
+    hero_cert: 'Recibida de Analista en Sistemas Informáticos',
     hero_role: 'AI Model Training: Data Quality &amp; Validation',
     hero_sub: 'Analista en Sistemas Informáticos en el último año de Ingeniería en Sistemas, ya trabajando en la industria de la IA, liderando la calidad de datos para el entrenamiento de modelos de IA en ITpipes. Bilingüe español–inglés (C2).',
     hero_cta1: 'Contactame →',
