@@ -70,7 +70,6 @@ window.va = window.va || function () { (window.vaq = window.vaq || []).push(argu
     sk_tools: 'Herramientas',
     certs_title: 'Siempre aprendiendo',
     cert_cyber: 'Ciberseguridad, Hacking Ético y Riesgo Digital',
-    cert_award: 'Premio a las Buenas Prácticas (UAI) por un proyecto de Inferencia Estadística, presentado en el podcast académico de la universidad.',
     cert_google: 'Análisis de Datos · Foundations of Project Management',
     contact_title: '¡Trabajemos juntos!',
     contact_sub: 'Abierta a oportunidades remotas, full-time y freelance.'
